@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The README records equality, singular and disconnected cases, empty vertex and edge classes, persistent zero eigenspaces, and all positive parameters. No strict decrease or zero-parameter claim was added.",
+      "clause": "conjecture-1-signature-monotonicity",
+      "conclusion": "The source’s decreasing signature is correctly rendered as signature at t less than or equal to signature at s. Lean counts positive minus negative characteristic roots with multiplicity, matching the source definition.",
+      "definitions": "The source’s F, G, H edge partition and M(ε)=L_G+εA_H agree with IsEdgePartition, mixedMatrix, SimpleGraph sup, Laplacian, adjacency matrix, and real scalar multiplication.",
+      "dependencies": "The solution’s first line pins the full upstream SHA and its theorem application matches the target binders. The declaration URL and local evidence identify the exact result and definition lines.",
+      "hypotheses": "Disjoint edge sets and union are represented by Disjoint G H and G ⊔ H = F. The real parameter hypotheses are exactly positivity of s and the order s≤t.",
+      "nonvacuity": "The paper supplies numerical Figure 1 evidence, and the fixed declaration has a theorem result for arbitrary finite V, partitions, and ordered positive parameters, so the target is not an empty or weakened instance.",
+      "quantifiers": "The source says every such graph and edge partition and every positive ordered pair 0<s≤t; Lean universally quantifies V, F, G, H, the partition proof, s and t with 0<s and s≤t.",
+      "scope_and_credit": "The original-conjecture role remains credited to Bonetto and Jardón Kojakhmetov. The TrureTuring declaration is cited only as prior-solution credit. The general A+εB observation is a separate subquestion without a supplied declaration.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a048f80f484e6edac20f1d45989913aae3c7505e3e0b959ef8c606511627a069",
+  "repository": "lean4human/L4H-20261210-003735-32B9-BonettoJardonKojakhmetovSignatureMonotonicity",
+  "reviewer_operation": "site-review-1K_u7ZvoOhM4e4icmf2Ijfl7tjO0suOYsIMt3jp96Yg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The requested clause is anchored to the frozen README sentence and the exact Lean inequality. The paper location is Section 3 Conjecture 1 on PDF page 7, with Definitions 1–3 and equation (1) on page 2 and Definitions 7–8 on page 4. The separate arbitrary-symmetric-pencil generalization is explicitly tracked as an independent source question rather than silently included.",
+  "source_digest": "b6b4e0e46dd92a8956876b50bc817c688ef097986426109b8829969b686c8354",
+  "target_id": "proposition"
+}
