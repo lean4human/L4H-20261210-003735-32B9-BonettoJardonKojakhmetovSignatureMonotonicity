@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-003735-32B9-BonettoJardonKojakhmetovSignatureMonotonicity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Prove that the signature of the mixed graph matrix $M(\\varepsilon)$ defined below is nonincreasing on the positive real axis. In other words, for every such graph and edge partition and all real numbers $0<s\\le t$,\n$$\n\\operatorname{sig}(M(t))\\le \\operatorname{sig}(M(s)).\n$$",
+          "title": "Bonetto–Jardón Kojakhmetov Conjecture 1 on the signature of mixed graph matrices",
+          "value": "The signature equals the dimension of the stable eigenspace minus that of the unstable eigenspace for the system $\\dot q=-M(\\varepsilon)q$. The conjecture describes how this difference changes as the weight of the adjacency matrix increases."
+        },
+        "zh": {
+          "statement": "证明下述混合图矩阵 $M(\\varepsilon)$ 的符号差在正实数轴上单调不增。也就是说，对每个满足条件的图及其边划分，以及任意实数 $0<s\\le t$，都有\n$$\n\\operatorname{sig}(M(t))\\le \\operatorname{sig}(M(s)).\n$$",
+          "title": "Bonetto–Jardón Kojakhmetov 猜想 1——混合图矩阵符号差的单调性",
+          "value": "在线性系统 $\\dot q=-M(\\varepsilon)q$ 中，符号差等于稳定特征空间的维数减去不稳定特征空间的维数。该猜想描述这一差值如何随邻接矩阵的权重增加而变化。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Riccardo Bonetto",
+          "Hildeberto Jardón Kojakhmetov"
+        ],
+        "locator": "Section 3, Conjecture 1, PDF p. 7.",
+        "path": "README.md",
+        "prior_credit": "The original paper poses the conjecture and gives numerical evidence in Figure 1. The cited TrureTuring declaration proves the graph conjecture for every finite vertex set, every specified edge partition and every pair of positive parameter values in increasing order.",
+        "revision": "a3aa41e435100ee8637ccb18e3a64c5cd289872d",
+        "sha256": "b6b4e0e46dd92a8956876b50bc817c688ef097986426109b8829969b686c8354"
+      },
+      "state": "preparing",
+      "target_digest": "ced2c9c04463cc87db042a9326b02b56e962eaede1043529d876e0edbd4985d5"
+    }
+  }
 }
