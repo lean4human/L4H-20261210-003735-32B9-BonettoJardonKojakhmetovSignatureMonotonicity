@@ -24,6 +24,30 @@
           "value": "在线性系统 $\\dot q=-M(\\varepsilon)q$ 中，符号差等于稳定特征空间的维数减去不稳定特征空间的维数。该猜想描述这一差值如何随邻接矩阵的权重增加而变化。"
         }
       },
+      "review": {
+        "boundary_cases": "The frozen README explicitly retains singular matrices, persistent kernels, disconnected graphs, empty edge classes, the empty vertex type, equality s=t, and the whole positive axis, with zero roots contributing zero.",
+        "correspondence": {
+          "conclusion": "The integer signature is the positive characteristic-root multiplicity minus the negative characteristic-root multiplicity, and the target compares the value at the larger parameter t to the value at s in the nonincreasing direction.",
+          "correspondence": "The English and Chinese request payloads decode to the same formulas. KaTeX 0.19.1 reports empty warning arrays for M(ε), 0<s≤t, sig(M(t))≤sig(M(s)), the matrix definition, partition equations, and N_+−N_-.",
+          "definitions": "F is finite simple undirected, G and H are spanning edge-disjoint subgraphs whose union is F; Lean uses SimpleGraph, Disjoint and sup, then L_G plus a scalar multiple of A_H.",
+          "hypotheses": "The target quantifies over all finite V with Fintype and DecidableEq, all F G H and a partition proof, then assumes 0<s and s≤t, which implies t is positive.",
+          "reviewer": "site-review-1K_u7ZvoOhM4e4icmf2Ijfl7tjO0suOYsIMt3jp96Yg",
+          "scope": "This review covers Conjecture 1 and its graph-matrix Lean target. The paper’s broader A+εB statement for arbitrary symmetric matrices is recorded separately as an independent subquestion.",
+          "source_statement": "The paper states Conjecture 1 as a monotonic decreasing signature for M(ε), and the frozen English and Chinese statements give sig(M(t)) ≤ sig(M(s)) whenever 0<s≤t."
+        },
+        "dependencies": "Solution.lean imports Target and the fixed TrureTuring revision b253d330cf4d798996da941c53ba792e34f46e40, then applies BonettoSignature.result with the partition, positivity, and order hypotheses.",
+        "domains": "Finite vertex types, simple loopless undirected graphs, real matrices, algebraic multiplicity of characteristic roots, and all positive real parameters are preserved in both languages and in Lean.",
+        "evidence": {
+          "audit_sha256": "dbd8af2c57f63691b45a18c8aef4039bd3b8f5c104e8e69e621d658750fcf448",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a048f80f484e6edac20f1d45989913aae3c7505e3e0b959ef8c606511627a069"
+        },
+        "nonvacuity": "The source gives numerical evidence in Figure 1 and the fixed upstream declaration proves the stated graph theorem for every finite vertex set and every permitted parameter pair.",
+        "preparer": "site-publication-a3aa41e435100ee8637ccb18e3a64c5cd289872d",
+        "reviewer": "site-review-1K_u7ZvoOhM4e4icmf2Ijfl7tjO0suOYsIMt3jp96Yg",
+        "source_sha256": "b6b4e0e46dd92a8956876b50bc817c688ef097986426109b8829969b686c8354",
+        "target_digest": "ced2c9c04463cc87db042a9326b02b56e962eaede1043529d876e0edbd4985d5"
+      },
       "source": {
         "authors": [
           "Riccardo Bonetto",
@@ -35,7 +59,7 @@
         "revision": "a3aa41e435100ee8637ccb18e3a64c5cd289872d",
         "sha256": "b6b4e0e46dd92a8956876b50bc817c688ef097986426109b8829969b686c8354"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ced2c9c04463cc87db042a9326b02b56e962eaede1043529d876e0edbd4985d5"
     }
   }
